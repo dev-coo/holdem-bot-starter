@@ -1,0 +1,12 @@
+{
+  "name": "holdem-bot-starter-js",
+  "version": "1.0.0",
+  "description": "홀덤 AI 대회용 JavaScript 봇 SDK",
+  "main": "index.js",
+  "scripts": {
+    "selfcheck": "node examples/run_selfcheck.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
